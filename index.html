@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>The Kingdom's Railway</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- screen -->
+    <div id="startScreen">
+        <h1>The Kingdom's Railway</h1>
+        <label for="playerName">Enter Your Name:</label>
+        <input type="text" id="playerName" placeholder="Player Name">
+        
+        <label for="mapChoice">Choose Map Difficulty:</label>
+        <select id="mapChoice">
+            <option value="easy">Easy</option>
+            <option value="hard">Hard</option>
+        </select>
+        <button id="buttonGameRules">Game Rules</button>
+
+        <button id="buttonStartGame">Start Game</button>
+    </div>
+
+    <div id="rulesScreen" style="display: none;">
+        <h2>Game Rules</h2>
+        <p>Build a continuous circular railway that reaches all accessible cells without crossing, branching, or reusing cells.</p>
+        <p>Terrain Types:</p>
+        <ul>
+            <li><strong>Empty:</strong> Any direction allowed.</li>
+            <li><strong>Bridge:</strong> Only straight lines.</li>
+            <li><strong>Mountain:</strong> Only 90° turns.</li>
+            <li><strong>Oasis:</strong> No railway allowed.</li>
+        </ul>
+        <button id="backToMenu">Back to Menu</button>
+    </div>
+
+    <div id="divPlayPage" style="display: none;">
+        <div id="grid"></div>
+        <div id="gameInfo">
+            <h2 id="h2PlayerName"></h2>
+            <h3 id="h3Difficulty"></h3>
+            <h3 id="h3Time">Time: 0:00</h3>
+            <h1 id="h1WinMessage"></h1>
+        </div>
+    </div>
+
+    <!-- menu  -->
+    <div id="menuContainer"></div>
+
+</body>
+</html>
+
+
